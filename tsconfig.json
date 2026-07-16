@@ -12,12 +12,29 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    "paths": {
+      "@shared/models": ["./projects/shared/src/lib/models/index.ts"],
+      "@shared/services": ["./projects/shared/src/lib/services/index.ts"],
+      "@shared/guards": ["./projects/shared/src/lib/guards/index.ts"]
+    }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    { "path": "./projects/shell/tsconfig.app.json" },
+    { "path": "./projects/shell/tsconfig.spec.json" },
+    { "path": "./projects/employee-management/tsconfig.app.json" },
+    { "path": "./projects/employee-management/tsconfig.spec.json" },
+    { "path": "./projects/leave-management/tsconfig.app.json" },
+    { "path": "./projects/leave-management/tsconfig.spec.json" },
+    { "path": "./projects/payroll/tsconfig.app.json" },
+    { "path": "./projects/payroll/tsconfig.spec.json" },
+    { "path": "./projects/reports/tsconfig.app.json" },
+    { "path": "./projects/reports/tsconfig.spec.json" }
+  ]
 }

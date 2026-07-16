@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "types": [],
+    "paths": {
+      "@shared/models": ["../../projects/shared/src/lib/models/index.ts"],
+      "@shared/services": ["../../projects/shared/src/lib/services/index.ts"],
+      "@shared/guards": ["../../projects/shared/src/lib/guards/index.ts"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "../shared/src/**/*.ts",
+    "../employee-management/src/app/**/*.ts",
+    "../leave-management/src/app/**/*.ts",
+    "../payroll/src/app/**/*.ts",
+    "../reports/src/app/**/*.ts"
+  ]
+}
